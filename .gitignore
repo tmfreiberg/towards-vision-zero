@@ -98,4 +98,8 @@ excluded/
 # Temporary archives, extracted in place and then deleted.
 /*-update-*.zip
 
+# ---- Scratch ----
+# Regenerable output: gate logs, commit-message drafts.
+/tmp/
+
 **/*.quarto_ipynb
